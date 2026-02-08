@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>CDN TECCORA- FLOAT DESIGN</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bungee&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Pacifico&family=Quicksand:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script defer src="./app.js"></script>
+  </head>
+
+  <body>
+    <div
+      style="
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 25px;
+      "
+    >
+      <h1>Teccora</h1>
+      <h2>Subtítulo</h2>
+
+      <button>Iniciar Sesión</button>
+      <button variant="secondary">Crear Cuenta</button>
+      <button variant="danger" weight="heavy">Eliminar Cuenta</button>
+      <button data-size="icon">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          fill="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M12 10a2 2 0 1 0 0 4 2 2 0 1 0 0-4m0 6a2 2 0 1 0 0 4 2 2 0 1 0 0-4m0-12a2 2 0 1 0 0 4 2 2 0 1 0 0-4"
+          ></path>
+        </svg>
+      </button>
+
+      <a href="https://teccora.vercel.app" target="_blank">Abrir Enlance</a>
+
+      <label for="name">Coloca tu nombre (Soy una Etiqueta):</label>
+      <input type="text" placeholder="Tu nombre..." id="name" />
+      <input type="number" placeholder="Tu edad..." />
+      <input type="date" />
+      <input type="email" placeholder="Tu correo electrónico..." />
+      <textarea placeholder="Escribe tu descripción..."></textarea>
+      <select name="fuits" id="fruits">
+        <option value="mango" selected>Mango</option>
+        <option value="platano">Plátano</option>
+        <option value="manzana">Manzana</option>
+      </select>
+
+      <firm>Powered by angelo.dev</firm>
+
+      <card weight="heavy" action="true" url="https://teccora.vercel.app">
+        <card_title>Card Title</card_title>
+        <p>This is a card component. It can contain any content you like.</p>
+        <button>Click Me</button>
+      </card>
+    </div>
+  </body>
+</html>
